@@ -1,0 +1,22 @@
+.mood-card {
+  padding: 1rem;
+  border: 2px solid #ccc;
+  border-radius: 10px;
+  margin: 1rem;
+  text-align: center;
+  transition: background-color 0.3s ease;
+}
+
+button {
+  margin: 0.5rem;
+  padding: 0.5rem 1rem;
+  border: none;
+  background-color: #333;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #555;
+}
